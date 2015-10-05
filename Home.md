@@ -4,7 +4,6 @@
 be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http://zhidao.baidu.com/link?url=_Pv44s30tcey6akN4oNG_vLbiHk5R04uRBFH6JDhhEHm19huEjIWbl-UqVj4OU8wIKZEOpN4_ufXEEFaJgF_Ereru15id32H1daepnP6MYW)!
 
 ## 第二期
-~ 试炼: [任务包](PreTasks2OMOOC)
 
 ### 学员索引
 
@@ -137,26 +136,4 @@ yangguan123@gmail.com
 ### 作品索引
 
 
-## 背景
 
-- **[OMOOC.py 旗舰班资源索引](Omooc1stIndx)**
-    + 出版教材...
-    + 优秀私人教程:
-      * ...
-
-### 梗
-
-- **劫点**
-
-
-### 课程公约
-
-- ...
-
-
-
-## (￣▽￣)
-- 150909 [大妈](http://wiki.zoomquiet.io/IMHO/om-how2b-dama) 重构默认索引
-- 150323 [Quiet Zoom | Coursera](https://www.coursera.org/user/i/dd724f171d17ec5c6c59039064ed6723)
-- 150316 大妈 批量挖坑
-- 150315 大妈 创立
