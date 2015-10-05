@@ -1,10 +1,10 @@
+- 规约: [缩写](HbShortRule)
 - 笔记:
     + [列表指南](HbMailingList)
 - 岩点:
     + [-3wd3 课前心境](Ml-3wd3)
     + [-2wd4 长徦之HIGH](Ml-2wd4)
     + [-1wd0 积极性思考](Log-1wd0)
-- [OMOOC.py 旗舰班资源索引](Omooc1stIndx)
 - 建议
     + [by 大妈](https://github.com/OpenMindClub/OMOOC.py/wiki/Adviceforcoding_DAMA)
 - 后援团: `py@openmind.club`
