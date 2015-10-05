@@ -17,7 +17,7 @@
     + 开课前,为负数
         * `-4wd3` 为 10.10前四周第三天,即 150916
     + 开课后,为正数
-        * `0wd1` 为 10.10当周第三天,即 151014
+        * `0wd3` 为 10.10当周第三天,即 151014
 
 ## 指代
 ~ 对课程中所有角色进行 geek 化的缩写,营造氛围
@@ -55,7 +55,7 @@
     + `OQ` ~ Openmind Quarter 开智一刻
     + `Gen` ~ 梗 , 那种有 meme 性能的短剧情
 - 常用缩写
-    + `WIP` ~ Work In Press 任务进行中
+    + `WIP` ~ Work In Progress 任务进行中
     + `Mdp` ~ [mdp](https://github.com/visit1985/mdp) A command-line based markdown presentation tool.
     + `Pr` ~ Public Relationship 公关稿
     + `Ml` ~ Mailling-list 列表通告
