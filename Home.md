@@ -109,19 +109,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@LIUJISHEN](https://github.com/LIUJISHEN) / [仓库](https://github.com/LIUJISHEN/omooc2py/) / [教程](https://LIUJISHEN.gitbooks.io/omooc2py/)
 
 
-
-1. wp-lai + https://github.com/wp-lai + 杭-Mac-小赖 + techwplai@gmail.com
-- CherHu+https://github.com/CherHu+上-mac-Cher+cher_hoo@hotmail.com
-- inodi+https://github.com/inodi+上海-win-716+jinjixiao@foxmail.com
-- JeremiahZhang + https://github.com/JeremiahZhang + SHD-win-雷雨 + zhangleisuda@gmail.com
-  + [gopython/PY-星际迷航-备战篇 at master · JeremiahZhang/gopython](https://github.com/JeremiahZhang/gopython/tree/master/PY-%E6%98%9F%E9%99%85%E8%BF%B7%E8%88%AA-%E5%A4%87%E6%88%98%E7%AF%87)
-  + [gitbookguide](https://www.gitbook.com/book/jeremiahzhang/gitbookguide/details)
-- jameszhou89+ https://github.com/jameszhou89 + 上-Mac-James周慧明 + zhouhuiming1989@gmail.com
-- feilala + https://github.com/feilalala + 上-Win-feilala + zrlong@gmail.com
-- imxdxd + https://github.com/imxdxd + 上-Mac-小岛 + 390190113@qq.com
-- picklecai+https://github.com/picklecai+上-win-蔡美娟+52421240@qq.com
-- Iris-Di + https://github.com/Iris-Di + 上-Win-简 + dys_sd@163.com
-
 #### 广
 1. [@whb1990111](https://github.com/whb1990111) / [仓库](https://github.com/whb1990111/omooc2py/) / [教程](https://whb1990111.gitbooks.io/omooc2py/)
 1. [@zhouqian3](https://github.com/zhouqian3) / [仓库](https://github.com/zhouqian3/omooc2py/) / [教程](https://zhouqian3.gitbooks.io/omooc2py/)
