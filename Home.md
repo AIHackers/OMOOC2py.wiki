@@ -4,6 +4,10 @@
 be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http://zhidao.baidu.com/link?url=_Pv44s30tcey6akN4oNG_vLbiHk5R04uRBFH6JDhhEHm19huEjIWbl-UqVj4OU8wIKZEOpN4_ufXEEFaJgF_Ereru15id32H1daepnP6MYW)!
 
 ## 第二期
+~ 索引格式
+
+- [@ZoomQuiet](https://github.com/zoomquiet) / [仓库](https://github.com/zoomquiet/omooc2py/) / [教程](https://zoomquiet.gitbooks.io/omooc2py/)
+
 
 ### 学员索引
 10.7 小白鼠:
