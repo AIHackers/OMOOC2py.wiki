@@ -6,7 +6,13 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ## 第二期
 
 ### 学员索引
+10.7 小白鼠:
 
+1. (￣▽￣)
+- (￣▽￣)
+- (￣▽￣)
+- (￣▽￣)
+- (￣▽￣)
 
 #### 北
 1. [fqlxxxxx](https://github.com/fqlxxxxx)  + 北-Mac-Alex+ alex.fql@gmail.com
