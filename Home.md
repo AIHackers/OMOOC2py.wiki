@@ -200,11 +200,11 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 ### 支持索引
 
-- CLO 首席开光师：[老阳/阳老](https://github.com/ouyangzhiping)
+- CLO 首席开光师:[老阳/阳老](https://github.com/ouyangzhiping)
   + 士气总长: [YixuanFranco](https://github.com/YixuanFranco)
-  + 课程经理： [CnFeat](https://github.com/cnfeat)（封爷）
-  + 营销经理： [闪闪](https://github.com/ishanshan)  
-- CEO 总布道师：[大妈](https://github.com/ZoomQuiet)  
+  + 课程经理: [CnFeat](https://github.com/cnfeat)(封爷)
+  + 营销经理: [闪闪](https://github.com/ishanshan)  
+- CEO 总布道师:[大妈](https://github.com/ZoomQuiet)  
 - PKD-开智教练 
   + [chientung91](https://github.com/chientung91)
   + [Azeril](https://github.com/Azeril)
@@ -216,7 +216,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
   + [@csufuyi](https://github.com/csufuyi)
   + [@badboy315](https://github.com/badboy315)
 - OMRobots 开智机器人: 
-  + 一休（1, 2, 3 号）
+  + 一休(1, 2, 3 号)
   + 小爱
   + 阿西莫夫
 
@@ -226,9 +226,9 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 - 大区: 北/上/广/9
 - OS: Mac/Win/Linux
-- 姓名：微信 ID，力求简短有力，各次元统一
+- 姓名:微信 ID,力求简短有力,各次元统一
 
-栗子：北-Mac-一休
+栗子:北-Mac-一休
 
 ### 面基索引
 面基指南...Orz 

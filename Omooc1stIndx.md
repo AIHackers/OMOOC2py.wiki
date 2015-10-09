@@ -191,7 +191,7 @@ Phoebe | [phoebeyeah](https://github.com/phoebeyeah) | [.py](https://github.com/
 ---- | ---- | ---- | ---- | ----
 冒孙飞 | [Rogersunfly](https://github.com/Rogersunfly) | [九组](https://github.com/Rogersunfly/Python9); [.py](https://github.com/Rogersunfly/omooc.py) / [.md](https://github.com/Rogersunfly/pythoncamp0) | [book](http://Rogersunfly.gitbooks.io/python/content/) | Y
 Frank Hu | [frank-the-obscure](https://github.com/frank-the-obscure) | [.py+.md](https://github.com/frank-the-obscure/pythoncamp0) | [book](http://frank-the-obscure.gitbooks.io/pythoncamp0/content/) | **Yes**
-Ziyan| GitHub | .py+.md |无效链接| ？？
+Ziyan| GitHub | .py+.md |无效链接| ??
 Arvin| [ARVN](https://github.com/ARVN)|[.py](https://github.com/ARVN/omooc.py)|[book](http://arvn.gitbooks.io/pythoncamp0)|Y
 
 姓名 | ID | 仓库 | 发布 | DISQUS

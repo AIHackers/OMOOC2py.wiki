@@ -1,8 +1,8 @@
 #大妈对编程学习的建议
 
-以下内容整理自大妈9月15日在开智 Python 预备班微信群讲座中的答疑。
+以下内容整理自大妈9月15日在开智 Python 预备班微信群讲座中的答疑. 
 
-本次讲座讲演视频请戳[究竟什么是编程.mp4](http://openmindclub.qiniudn.com/res/tapes/omooc/pre_2.OMOOC.py-XvQHVi8aqJk.mp4) / [讲演幻灯](http://openmindclub.qiniudn.com/res/tapes/omooc/pre_2OMOOC_py-WhatifCoding.pdf)。
+本次讲座讲演视频请戳[究竟什么是编程.mp4](http://openmindclub.qiniudn.com/res/tapes/omooc/pre_2.OMOOC.py-XvQHVi8aqJk.mp4) / [讲演幻灯](http://openmindclub.qiniudn.com/res/tapes/omooc/pre_2OMOOC_py-WhatifCoding.pdf). 
 
 ## Q1: 请问大妈,看完"笨方法学python"之后,开始学习哪本书或做哪些习题?
 A1:如果笨办法学python你看完了,其实已经用不着再看其他书或者做什么习题了,因为你只是看了这本书,没有把里面的所有练习做了,说明你并没有打算真的入手开始学习python或者进入编程世界. 其实笨办法学python. 前二十课真的全部理解了你就已经入门,可以去开始开发几个软件了,那么之后再学习什么书,得根据你想解决的领域问题. 自己查,自己装,自己做完全自在啦!那么做习题.  嗯,这个事我就不吐槽了. 

@@ -8,7 +8,7 @@
 - 2OMOOCpy ~ 2.OMOOC.py
     + OpenMind's MOOC Python 课程第二期
     + 当然,这有个不吻合编程习惯的梗....
-    + [@YixuanFranco](https://github.com/YixuanFranco) [为什么大多数编程语言中的数组都是从0开始计数的，比从1开始计数有什么好处？](http://www.zhihu.com/question/20302205?rf=20189312) 
+    + [@YixuanFranco](https://github.com/YixuanFranco) [为什么大多数编程语言中的数组都是从0开始计数的,比从1开始计数有什么好处?](http://www.zhihu.com/question/20302205?rf=20189312) 
 - 勇猛精进:
     + 无量寿经上曰:'勇猛精进,志愿无倦. '
     + "精进"一词,是梵语毗梨耶(Virya)的意译,有时也译为"勤",意为勤修佛法,即毫不懈怠地修善止恶,利益众生. 
