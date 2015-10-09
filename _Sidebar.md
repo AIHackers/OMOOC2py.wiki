@@ -1,4 +1,4 @@
-- 规约: [缩写](HbShortRule)
+- 规约: [缩写](HbShortRule)/[梗](IdxGen)
 - 笔记:
     + [列表指南](HbMailingList)
 - 岩点:
