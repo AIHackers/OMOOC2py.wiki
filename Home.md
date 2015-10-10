@@ -12,11 +12,13 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ### 学员索引
 10.7 小白鼠:
 
-1. (￣▽￣)
-- (￣▽￣)
-- (￣▽￣)
-- (￣▽￣)
-- (￣▽￣)
+1. [@4plus-ma](https://github.com/4plus-ma) / [仓库](https://github.com/4plus-ma/omooc2py/) / [教程](https://4plus-ma.gitbooks.io/omooc2py/)
+- [@Awlter](https://github.com/Awlter) / [仓库](https://github.com/Awlter/omooc2py/) / [教程](https://Awlter.gitbooks.io/omooc2py/)
+- [@conn820](https://github.com/conn820) / [仓库](https://github.com/conn820/omooc2py/) / [教程](https://conn820.gitbooks.io/omooc2py/)
+- [@xpgeng](https://github.com/xpgeng) / [仓库](https://github.com/xpgeng/omooc2py/) / [教程](https://xpgeng.gitbooks.io/omooc2py/)
+- [@lixiguangzhou](https://github.com/lixiguangzhou) / [仓库](https://github.com/lixiguangzhou/omooc2py/) / [教程](https://lixiguangzhou.gitbooks.io/omooc2py/)
+- [@jimmy0717](https://github.com/jimmy0717) / [仓库](https://github.com/jimmy0717/omooc2py/) / [教程](https://jimmy0717.gitbooks.io/omooc2py/)
+- [@chuxueyou](https://github.com/chuxueyou) / [仓库](https://github.com/chuxueyou/omooc2py/) / [教程](https://chuxueyou.gitbooks.io/omooc2py/)
 
 #### 北
 1. [@chenyan423](https://github.com/chenyan423) / [仓库](https://github.com/chenyan423/omooc2py/) / [教程](https://chenyan423.gitbooks.io/omooc2py/)
@@ -66,7 +68,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@summer724](https://github.com/summer724) / [仓库](https://github.com/summer724/omooc2py/) / [教程](https://summer724.gitbooks.io/omooc2py/)
 1. [@andreachin](https://github.com/andreachin) / [仓库](https://github.com/andreachin/omooc2py/) / [教程](https://andreachin.gitbooks.io/omooc2py/)
 1. [@arctic-snow](https://github.com/arctic-snow) / [仓库](https://github.com/arctic-snow/omooc2py/) / [教程](https://arctic-snow.gitbooks.io/omooc2py/)
-1. [@chuxueyo](https://github.com/chuxueyo) / [仓库](https://github.com/chuxueyo/omooc2py/) / [教程](https://chuxueyo.gitbooks.io/omooc2py/)
+- [@chuxueyou](https://github.com/chuxueyou) / [仓库](https://github.com/chuxueyou/omooc2py/) / [教程](https://chuxueyou.gitbooks.io/omooc2py/)
 
 
 #### 上
