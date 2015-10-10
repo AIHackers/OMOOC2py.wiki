@@ -1,5 +1,5 @@
 - 规约: [缩写](HbShortRule)/[梗](IdxGen)
-- 岩点:Ml0wd0JumpIn
+- 岩点:
     + [0wd0 开课手册](Ml0wd0)
     + [-3wd3 课前心境](Ml-3wd3)
     + [-2wd4 长徦之HIGH](Ml-2wd4)
