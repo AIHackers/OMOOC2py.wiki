@@ -1,3 +1,8 @@
+- 录音: [omooc2py/151010_0wd0](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/index.html)
+- 幻灯: [OMOOC2py_101.pdf](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/OMOOC2py_101.pdf)
+- 导图: [151010_yzp_mmappin.jpg](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/151010_yzp_mmappin.jpg)
+  + 感谢这位第一时间给大家挠痒痒儿的学员!
+
 # [0wd0]异星的启航规约
 
 `程序YUAN` 的世界,在大家眼中宛若异星,充斥着似是而非的术语,符咒般的代码,永远沉默的终端...
