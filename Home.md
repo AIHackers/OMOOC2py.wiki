@@ -174,7 +174,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@wzzlj](https://github.com/wzzlj) / [仓库](https://github.com/wzzlj/omooc2py/) / [教程](https://wzzlj.gitbooks.io/omooc2py/)
 1. [@zoejane](https://github.com/zoejane) / [仓库](https://github.com/zoejane/omooc2py/) / [教程](https://zoejane.gitbooks.io/omooc2py/)
 1. [@zoewang91](https://github.com/zoewang91) / [仓库](https://github.com/zoewang91/omooc2py/) / [教程](https://zoewang91.gitbooks.io/omooc2py/)
-1. [@chcaravalle](https://github.com/chcaravalle) / [仓库](https://github.com/chcaravalle/omooc2py/) / [教程](https://chcaravalle.gitbooks.io/omooc2py/)
 1. [@shawn0lee0](https://github.com/shawn0lee0) / [仓库](https://github.com/shawn0lee0/omooc2py/) / [教程](https://shawn0lee0.gitbooks.io/omooc2py/)
 1. [@Ericmio](https://github.com/Ericmio) / [仓库](https://github.com/Ericmio/omooc2py/) / [教程](https://Ericmio.gitbooks.io/omooc2py/)
 1. [@Normanplus](https://github.com/Normanplus) / [仓库](https://github.com/Normanplus/omooc2py/) / [教程](https://Normanplus.gitbooks.io/omooc2py/)
