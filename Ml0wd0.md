@@ -2,6 +2,7 @@
 - 幻灯: [OMOOC2py_101.pdf](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/OMOOC2py_101.pdf)
 - 导图: ![151010_yzp_mmappin.jpg](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/151010_yzp_mmappin.jpg)
   + 感谢这位第一时间给大家挠痒痒儿的学员!
+  + [@shawn0lee0](https://github.com/shawn0lee0)
 
 # [0wd0]异星的启航规约
 
