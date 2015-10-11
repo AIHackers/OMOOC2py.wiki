@@ -200,7 +200,11 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@kingking](https://github.com/kingking) / [仓库](https://github.com/kingking/omooc2py/) / [教程](https://kingking.gitbooks.io/omooc2py/)
 
 
-### 支持索引
+## 成功劝阻
+~ 学员索引
+
+
+## 支持索引
 
 - CLO 首席开光师:[老阳/阳老](https://github.com/ouyangzhiping)
   + 士气总长: [YixuanFranco](https://github.com/YixuanFranco)
