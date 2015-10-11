@@ -200,7 +200,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 ## 成功劝阻
-~ 学员索引
+1. [@chcaravalle](https://github.com/chcaravalle) / [仓库](https://github.com/chcaravalle/omooc2py/) / [教程](https://chcaravalle.gitbooks.io/omooc2py/)
 
 
 ## 支持索引
@@ -247,6 +247,5 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ...
 
 ### 作品索引
-
 
 
