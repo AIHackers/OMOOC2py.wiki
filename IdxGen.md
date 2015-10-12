@@ -50,6 +50,18 @@
         - ...
     + 相信你一定会被自己感动的哪!
 
+### PP
+~ `Peer Pressure` 同侪（chai）压力
+
+- 故老相传, `PP` 乃开智第0个小伙伴!
+- 典出:`左传` 晋郑同侪，其过子弟，固将礼焉，况天之所启乎"？弗听。
+- E出:`圣经` peer pressure:the strong influence of a group, especially of children, on members of that group to behave as everyone else does.
+- 朋友之间的影响力叫同侪压力
+    + 因为压力只能来自内心
+    + 只有自己上心的人,才能传递进压力
+    + 也只有这种压力是难以逃避的
+
+
 
 
 ## 技术行话
