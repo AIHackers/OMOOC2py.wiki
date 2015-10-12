@@ -65,7 +65,7 @@
 ### Export is most cruel Import!
 ~ **输出是更残酷的输入!**
 
-- 典出: [写就是写本身的报酬 - 读立写生](http://cnfeat.com/blog/2015/09/15/what-i-give-is-what-i-get/)
+- 典出: [开智新青年 | 陈素封：输出是更残酷的输入](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=206448418&idx=1&sn=6f92a997cef2ed04f9dceb92a33cc631&key=2877d24f51fa5384851d8e74716ca858408b62b2bc27fb99d4a75d62caa261c8c94a7dd91beea4f7a87ac90aa9b0cebf&ascene=0&uin=MTg1NDU4NTY4MQ%3D%3D&devicetype=iMac+MacBookPro8%2C2+OSX+OSX+10.11+build(15A284)&version=11020201&pass_ticket=gZC4s7Xcb2PyAbXTiOLZnLCNAQ1ykGKmkAAKi%2B0Ax5jMp5emMdWRRgRj%2FfSrA3ZK)([写就是写本身的报酬 - 读立写生](http://cnfeat.com/blog/2015/09/15/what-i-give-is-what-i-get/))
 - 分析: 学习是输入,写作是输出,但是两者其实没有本质的不同!
     + 学习时, 是将外部信息输入到自己的大脑中,形成自己的知识树/概念体系...
     + 写作时, 是将自己的经验/知识格式化为其它人可以输入大脑,形成新的知识树/概念体系...
