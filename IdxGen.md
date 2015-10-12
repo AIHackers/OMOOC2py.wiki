@@ -55,15 +55,14 @@
 
 - 故老相传, `PP` 乃开智第0个小伙伴!
 - 典出:`左传` 晋郑同侪，其过子弟，固将礼焉，况天之所启乎"？弗听。
-- E出:`圣经` peer pressure:the strong influence of a group, especially of children, on members of that group to behave as everyone else does.
+- E出:`圣经` Peer pressure: The strong influence of a group, especially of children, on members of that group to behave as everyone else does.
 - 朋友之间的影响力叫同侪压力
     + 因为压力只能来自内心
     + 只有自己上心的人,才能传递进压力
     + 也只有这种压力是难以逃避的
 
 
-### Export is most cruel Import!
-~ **输出是更残酷的输入!**
+### 输出是更残酷的输入! 
 
 - 典出: [开智新青年 | 陈素封：输出是更残酷的输入](http://mp.weixin.qq.com/s?__biz=MzA4ODM4ODQ3MQ==&mid=206448418&idx=1&sn=6f92a997cef2ed04f9dceb92a33cc631&key=2877d24f51fa5384851d8e74716ca858408b62b2bc27fb99d4a75d62caa261c8c94a7dd91beea4f7a87ac90aa9b0cebf&ascene=0&uin=MTg1NDU4NTY4MQ%3D%3D&devicetype=iMac+MacBookPro8%2C2+OSX+OSX+10.11+build(15A284)&version=11020201&pass_ticket=gZC4s7Xcb2PyAbXTiOLZnLCNAQ1ykGKmkAAKi%2B0Ax5jMp5emMdWRRgRj%2FfSrA3ZK)([写就是写本身的报酬 - 读立写生](http://cnfeat.com/blog/2015/09/15/what-i-give-is-what-i-get/))
 - 分析: 学习是输入,写作是输出,但是两者其实没有本质的不同!
@@ -102,13 +101,13 @@
 
 
 ## 技术行话
-~ 收集课程中提及的 `idioms`
+~ 收集课程中提及的 `terms`
 
 ### 小黄鸭调试法
 ~ ([Rubber duck debugging - Wikipedia, the free encyclopedia](https://en.wikipedia.org/wiki/Rubber_duck_debugging))
 - 小黄鸭调试法(又称橡皮鸭调试法,黄鸭除虫法)是软件工程中使用的调试代码方法之一. 此概念是参照于一个来自"程序员修炼之道"书中的一个故事. 传说中程序大师随身携带一只小黄鸭,在调试代码的时候会在桌上放上这只小黄鸭,然后详细地向鸭子解释每行代码. 
 - 许多程序员都有过向别人(甚至可能向完全不会编程的人)提问及解释编程问题,就在解释的过程中击中了问题的解决方案. 一边阐述代码的意图一边观察它实际上的意图并做调试,这两者之间的任何不协调会变得很明显,并且更容易发现自己的错误. 如果没有玩具小鸭子也可以考虑向其它东西倾诉,比如桌上的花花草草,键盘鼠标. 
-- 类似的,有一种现象叫做ConeofAnswers,这是一个常见的现象. 你的朋友跑来问你一个问题,但是当他自己把问题说完,或者说到一半的时候就想出了答案走了,留下一脸茫然的你. 是的,这个时候你就起到了那只小黄鸭的作用. 
+- 类似的,有一种现象叫做 [Cone of Answers](http://c2.com/cgi/wiki?ConeOfAnswers),这是一个常见的现象. 你的朋友跑来问你一个问题,但是当他自己把问题说完,或者说到一半的时候就想出了答案走了,留下一脸茫然的你. 是的,这个时候你就起到了那只小黄鸭的作用. 
 - 相似的概念还有不少,列如自白调试,纸板程序员或程序员的假人,想出脑外等等. 总的来说,在你试图表述自己的想法的过程中,自然地在促使自己去整理思路,重新考虑问题. 
 
 即:
