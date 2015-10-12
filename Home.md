@@ -200,12 +200,12 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 ## 成功劝阻
-1. [@chcaravalle](https://github.com/chcaravalle) / [仓库](https://github.com/chcaravalle/omooc2py/) / [教程](https://chcaravalle.gitbooks.io/omooc2py/)
-1. [@zhangyongyu](https://github.com/zhangyongyu) / [仓库](https://github.com/zhangyongyu/omooc2py/) / [教程](https://zhangyongyu.gitbooks.io/omooc2py/)
-1. [@cmeleslilijing](https://github.com/meleslilijing) / [仓库](https://github.com/meleslilijing/omooc2py/) / [教程](https://meleslilijing.gitbooks.io/omooc2py/)
-1. [@zhuzuojun](https://github.com/zhuzuojun) / [仓库](https://github.com/zhuzuojun/omooc2py/) / [教程](https://zhuzuojun.gitbooks.io/omooc2py/)
-1. [@waldlecai](https://github.com/waldlecai) / [仓库](https://github.com/waldlecai/omooc2py/) / [教程](https://waldlecai.gitbooks.io/omooc2py/)
-1. [@Xiangfeiyin](https://github.com/Xiangfeiyin) / [仓库](https://github.com/Xiangfeiyin/omooc2py/) / [教程](https://Xiangfeiyin.gitbooks.io/omooc2py/)
+1. [@chcaravalle](https://github.com/chcaravalle) 
+1. [@zhangyongyu](https://github.com/zhangyongyu) 
+1. [@cmeleslilijing](https://github.com/meleslilijing) 
+1. [@zhuzuojun](https://github.com/zhuzuojun) 
+1. [@waldlecai](https://github.com/waldlecai) 
+1. [@Xiangfeiyin](https://github.com/Xiangfeiyin) 
 -	ouou
 -	salu
 -	daodao101
