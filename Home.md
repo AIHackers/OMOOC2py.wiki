@@ -32,7 +32,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@xiangshan](https://github.com/xiangshan) / [仓库](https://github.com/xiangshan/omooc2py/) / [教程](https://xiangshan.gitbooks.io/omooc2py/)
 1. [@lk1879](https://github.com/lk1879) / [仓库](https://github.com/lk1879/omooc2py/) / [教程](https://lk1879.gitbooks.io/omooc2py/)
 1. [@yangshaoshun](https://github.com/yangshaoshun) / [仓库](https://github.com/yangshaoshun/omooc2py/) / [教程](https://yangshaoshun.gitbooks.io/omooc2py/)
-1. [@hysic](https://github.com/hysic) / [仓库](https://github.com/hysic/omooc2py/) / [教程](https://hysic.gitbooks.io/omooc2py/)
+1. [@hysic](https://github.com/hysic) / [仓库](https://github.com/hysic/omooc2py/) / [教程](https://www.gitbook.com/book/hysic/hysic-s-python-journey/details)
 1. [@fqlxxxxx](https://github.com/fqlxxxxx) / [仓库](https://github.com/fqlxxxxx/omooc2py/) / [教程](https://fqlxxxxx.gitbooks.io/omooc2py/)
 1. [@jorylu](https://github.com/jorylu) / [仓库](https://github.com/jorylu/omooc2py/) / [教程](https://jorylu.gitbooks.io/omooc2py/)
 1. [@Eloisechou1](https://github.com/Eloisechou1) / [仓库](https://github.com/Eloisechou1/omooc2py/) / [教程](https://Eloisechou1.gitbooks.io/omooc2py/)
@@ -257,4 +257,3 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ...
 
 ### 作品索引
-
