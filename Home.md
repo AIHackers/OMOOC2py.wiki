@@ -61,7 +61,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@xiaoyuer](https://github.com/xiaoyuer) / [仓库](https://github.com/xiaoyuer/omooc2py/) / [教程](https://xiaoyuer.gitbooks.io/omooc2py/)
 1. [@janice-lu-zeng](https://github.com/janice-lu-zeng) / [仓库](https://github.com/janice-lu-zeng/omooc2py/) / [教程](https://janice-lu-zeng.gitbooks.io/omooc2py/)
 1. [@jane325](https://github.com/jane325) / [仓库](https://github.com/jane325/omooc2py/) / [教程](https://jane325.gitbooks.io/omooc2py/)
-1. [@zhoubaobao](https://github.com/zhoubaobao) / [仓库](https://github.com/zhoubaobao/omooc2py/) / [教程](https://zhoubaobao.gitbooks.io/omooc2py/)
 1. [@angdali](https://github.com/angdali) / [仓库](https://github.com/angdali/omooc2py/) / [教程](https://angdali.gitbooks.io/omooc2py/)
 1. [@hongzhih](https://github.com/hongzhih) / [仓库](https://github.com/hongzhih/omooc2py/) / [教程](https://hongzhih.gitbooks.io/omooc2py/)
 1. [@liangchaob](https://github.com/liangchaob) / [仓库](https://github.com/liangchaob/omooc2py/) / [教程](https://liangchaob.gitbooks.io/omooc2py/)
