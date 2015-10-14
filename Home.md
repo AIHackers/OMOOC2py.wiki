@@ -249,8 +249,8 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 栗子:北-Mac-一休
 
-### 面基索引
-面基指南...Orz 
+### `同侪汇`索引
+同侪汇指南...Orz 
 
 #### 京冿塘
 ...
