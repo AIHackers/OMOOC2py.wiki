@@ -139,7 +139,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@rayxiehui](https://github.com/rayxiehui) / [仓库](https://github.com/rayxiehui/omooc2py/) / [教程](https://rayxiehui.gitbooks.io/omooc2py/)
 1. [@jasonycliu](https://github.com/jasonycliu) / [仓库](https://github.com/jasonycliu/omooc2py/) / [教程](https://jasonycliu.gitbooks.io/omooc2py/)
 1. [@Jessicamiejiu](https://github.com/Jessicamiejiu) / [仓库](https://github.com/Jessicamiejiu/omooc2py/) / [教程](https://Jessicamiejiu.gitbooks.io/omooc2py/)
-1. [@aJiea](https://github.com/aJiea) / [仓库](https://github.com/aJiea/omooc2py/) / [教程](https://aJiea.gitbooks.io/omooc2py/)
+1. [@aJiea](https://github.com/aJiea) / [仓库](https://github.com/aJiea/omooc2py/) / [教程](https://aJiea.gitbooks.io/miss-python-and-the-holy-geeks/)
 1. [@LilinAndLilian](https://github.com/LilinAndLilian) / [仓库](https://github.com/LilinAndLilian/omooc2py/) / [教程](https://LilinAndLilian.gitbooks.io/omooc2py/)
 1. [@Cloudtree11](https://github.com/Cloudtree11) / [仓库](https://github.com/Cloudtree11/omooc2py/) / [教程](https://Cloudtree11.gitbooks.io/omooc2py/)
 1. [@4plus-ma](https://github.com/4plus-ma) / [仓库](https://github.com/4plus-ma/omooc2py/) / [教程](https://4plus-ma.gitbooks.io/omooc2py/)
