@@ -164,3 +164,31 @@
     自然上身
     是也乎,(￣▽￣)
 
+
+### 俺来也！
+
+    自力更生
+    一切可能
+    坐等帮助
+    没有然后
+    开智气质
+    改天换地
+    俺来也！
+    ¯\_(ツ)_/¯
+
+
+### re:Miss Python and the Holy Geeks
+~ [Chapter III: CODING | Miss Python and the Holy Geeks](https://ajiea.gitbooks.io/miss-python-and-the-holy-geeks/content/chapter3.html)
+
+
+    编程本无路
+    学习亦非苦
+    本来自在天
+    何处忘先慧
+
+    (￣▽￣)
+
+    灵蠎本自在
+    弗学即可用
+    为何不动手
+    日日暗烦忧

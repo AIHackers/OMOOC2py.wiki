@@ -12,15 +12,16 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ### 学员索引
 10.7 小白鼠:
 
-1. [@4plus-ma](https://github.com/4plus-ma) / [仓库](https://github.com/4plus-ma/omooc2py/) / [教程](https://4plus-ma.gitbooks.io/omooc2py/)
-- [@Awlter](https://github.com/Awlter) / [仓库](https://github.com/Awlter/omooc2py/) / [教程](https://Awlter.gitbooks.io/omooc2py/)
-- [@conn820](https://github.com/conn820) / [仓库](https://github.com/conn820/omooc2py/) / [教程](https://conn820.gitbooks.io/omooc2py/)
-- [@xpgeng](https://github.com/xpgeng) / [仓库](https://github.com/xpgeng/omooc2py/) / [教程](https://xpgeng.gitbooks.io/omooc2py/)
-- [@lixiguangzhou](https://github.com/lixiguangzhou) / [仓库](https://github.com/lixiguangzhou/omooc2py/) / [教程](https://lixiguangzhou.gitbooks.io/omooc2py/)
-- [@jimmy0717](https://github.com/jimmy0717) / [仓库](https://github.com/jimmy0717/omooc2py/) / [教程](https://jimmy0717.gitbooks.io/omooc2py/)
-- [@chuxueyou](https://github.com/chuxueyou) / [仓库](https://github.com/chuxueyou/omooc2py/) / [教程](https://chuxueyou.gitbooks.io/omooc2py/)
+1. [@4plus-ma](https://github.com/4plus-ma)
+- [@Awlter](https://github.com/Awlter)
+- [@conn820](https://github.com/conn820)
+- [@xpgeng](https://github.com/xpgeng)
+- [@lixiguangzhou](https://github.com/lixiguangzhou)
+- [@jimmy0717](https://github.com/jimmy0717) 
+- [@chuxueyou](https://github.com/chuxueyou) 
 
 #### 北
+1. ★ [@fqlxxxxx](https://github.com/fqlxxxxx) / [仓库](https://github.com/fqlxxxxx/omooc2py/) / [教程](https://fqlxxxxx.gitbooks.io/omooc2py/)
 1. [@chenyan423](https://github.com/chenyan423) / [仓库](https://github.com/chenyan423/omooc2py/) / [教程](https://chenyan423.gitbooks.io/omooc2py/)
 1. [@kristain630](https://github.com/kristain630) / [仓库](https://github.com/kristain630/omooc2py/) / [教程](https://kristain630.gitbooks.io/omooc2py/)
 1. [@gezizouzou](https://github.com/gezizouzou) / [仓库](https://github.com/gezizouzou/omooc2py/) / [教程](https://gezizouzou.gitbooks.io/omooc2py/)
@@ -33,7 +34,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@lk1879](https://github.com/lk1879) / [仓库](https://github.com/lk1879/omooc2py/) / [教程](https://lk1879.gitbooks.io/omooc2py/)
 1. [@yangshaoshun](https://github.com/yangshaoshun) / [仓库](https://github.com/yangshaoshun/omooc2py/) / [教程](https://yangshaoshun.gitbooks.io/omooc2py/)
 1. [@hysic](https://github.com/hysic) / [仓库](https://github.com/hysic/omooc2py/) / [教程](https://www.gitbook.com/book/hysic/hysic-s-python-journey/details)
-1. [@fqlxxxxx](https://github.com/fqlxxxxx) / [仓库](https://github.com/fqlxxxxx/omooc2py/) / [教程](https://fqlxxxxx.gitbooks.io/omooc2py/)
 1. [@jorylu](https://github.com/jorylu) / [仓库](https://github.com/jorylu/omooc2py/) / [教程](https://jorylu.gitbooks.io/omooc2py/)
 1. [@Eloisechou1](https://github.com/Eloisechou1) / [仓库](https://github.com/Eloisechou1/omooc2py/) / [教程](https://Eloisechou1.gitbooks.io/omooc2py/)
 1. [@PursuitCane](https://github.com/PursuitCane) / [仓库](https://github.com/PursuitCane/omooc2py/) / [教程](https://PursuitCane.gitbooks.io/omooc2py/)
@@ -71,7 +71,14 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 #### 上
+<<<<<<< HEAD
 1. [@wp-lai](https://github.com/wp-lai) / [仓库](https://github.com/wp-lai/my_0moocpy/) / [教程](https://wp-lai.gitbooks.io/learn-python/)
+=======
+1. ★☆☆ [@JeremiahZhang](https://github.com/JeremiahZhang) / [仓库](https://github.com/JeremiahZhang/omooc2py/) / [教程](https://JeremiahZhang.gitbooks.io/omooc2py/)  
+  + [gopython/PY-星际迷航-备战篇 at master · JeremiahZhang/gopython](https://github.com/JeremiahZhang/gopython/tree/master/PY-%E6%98%9F%E9%99%85%E8%BF%B7%E8%88%AA-%E5%A4%87%E6%88%98%E7%AF%87)
+  + [gitbookguide](https://www.gitbook.com/book/jeremiahzhang/gitbookguide/details)
+1. ☆ [@wp-lai](https://github.com/wp-lai) / [仓库](https://github.com/wp-lai/my_0moocpy/) / [教程](https://www.gitbook.com/book/wp-lai/learn-python/)
+>>>>>>> origin/master
 1. [@ziz9](https://github.com/ziz9) / [仓库](https://github.com/ziz9/omooc2py/) / [教程](https://ziz9.gitbooks.io/omooc2py/)
 1. [@conn820](https://github.com/conn820) / [仓库](https://github.com/conn820/omooc2py/) / [教程](https://conn820.gitbooks.io/omooc2py/)
 1. [@jiaoqing](https://github.com/jiaoqing) / [仓库](https://github.com/jiaoqing/omooc2py/) / [教程](https://jiaoqing.gitbooks.io/omooc2py/)
@@ -97,9 +104,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@SophieXS](https://github.com/SophieXS) / [仓库](https://github.com/SophieXS/omooc2py/) / [教程](https://SophieXS.gitbooks.io/omooc2py/)
 1. [@wwshen](https://github.com/wwshen) / [仓库](https://github.com/wwshen/omooc2py/) / [教程](https://wwshen.gitbooks.io/omooc2py/)
 1. [@inodi](https://github.com/inodi) / [仓库](https://github.com/inodi/omooc2py/) / [教程](https://inodi.gitbooks.io/omooc2py/)
-1. [@JeremiahZhang](https://github.com/JeremiahZhang) / [仓库](https://github.com/JeremiahZhang/omooc2py/) / [教程](https://JeremiahZhang.gitbooks.io/omooc2py/)  
-  + [gopython/PY-星际迷航-备战篇 at master · JeremiahZhang/gopython](https://github.com/JeremiahZhang/gopython/tree/master/PY-%E6%98%9F%E9%99%85%E8%BF%B7%E8%88%AA-%E5%A4%87%E6%88%98%E7%AF%87)
-  + [gitbookguide](https://www.gitbook.com/book/jeremiahzhang/gitbookguide/details)
 1. [@Lcking](https://github.com/Lcking) / [仓库](https://github.com/Lcking/omooc2py/) / [教程](https://Lcking.gitbooks.io/omooc2py/)
 1. [@rusell123](https://github.com/rusell123) / [仓库](https://github.com/rusell123/omooc2py/) / [教程](https://rusell123.gitbooks.io/omooc2py/)
 1. [@lotusofblue](https://github.com/lotusofblue) / [仓库](https://github.com/lotusofblue/omooc2py/) / [教程](https://lotusofblue.gitbooks.io/omooc2py/)
@@ -111,6 +115,9 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 #### 广
+
+1. ★ [@aJiea](https://github.com/aJiea) / [仓库](https://github.com/aJiea/omooc2py/) / [教程](https://aJiea.gitbooks.io/miss-python-and-the-holy-geeks/)
+1. ★ [@sherlockhoatszx](https://github.com/sherlockhoatszx) / [仓库](https://github.com/sherlockhoatszx/omooc2py/) / [教程](https://sherlockhoatszx.gitbooks.io/omooc2py/)
 1. [@whb1990111](https://github.com/whb1990111) / [仓库](https://github.com/whb1990111/omooc2py/) / [教程](https://whb1990111.gitbooks.io/omooc2py/)
 1. [@zhouqian3](https://github.com/zhouqian3) / [仓库](https://github.com/zhouqian3/omooc2py/) / [教程](https://zhouqian3.gitbooks.io/omooc2py/)
 1. [@liangdl](https://github.com/liangdl) / [仓库](https://github.com/liangdl/omooc2py/) / [教程](https://liangdl.gitbooks.io/omooc2py/)
@@ -129,7 +136,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@cxiaodian](https://github.com/cxiaodian) / [仓库](https://github.com/cxiaodian/omooc2py/) / [教程](https://cxiaodian.gitbooks.io/omooc2py/)
 1. [@zjuguxi](https://github.com/zjuguxi) / [仓库](https://github.com/zjuguxi/omooc2py/) / [教程](https://zjuguxi.gitbooks.io/omooc2py/)
 1. [@demonmax](https://github.com/demonmax) / [仓库](https://github.com/demonmax/omooc2py/) / [教程](https://demonmax.gitbooks.io/omooc2py/)
-1. [@sherlockhoatszx](https://github.com/sherlockhoatszx) / [仓库](https://github.com/sherlockhoatszx/omooc2py/) / [教程](https://sherlockhoatszx.gitbooks.io/omooc2py/)
 1. [@wayson1990](https://github.com/wayson1990) / [仓库](https://github.com/wayson1990/omooc2py/) / [教程](https://wayson1990.gitbooks.io/omooc2py/)
 1. [@William-Shen](https://github.com/William-Shen) / [仓库](https://github.com/William-Shen/omooc2py/) / [教程](https://William-Shen.gitbooks.io/omooc2py/)
 1. [@bambooom](https://github.com/bambooom) / [仓库](https://github.com/bambooom/omooc2py/) / [教程](https://bambooom.gitbooks.io/omooc2py/)
@@ -139,7 +145,6 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 1. [@rayxiehui](https://github.com/rayxiehui) / [仓库](https://github.com/rayxiehui/omooc2py/) / [教程](https://rayxiehui.gitbooks.io/omooc2py/)
 1. [@jasonycliu](https://github.com/jasonycliu) / [仓库](https://github.com/jasonycliu/omooc2py/) / [教程](https://jasonycliu.gitbooks.io/omooc2py/)
 1. [@Jessicamiejiu](https://github.com/Jessicamiejiu) / [仓库](https://github.com/Jessicamiejiu/omooc2py/) / [教程](https://Jessicamiejiu.gitbooks.io/omooc2py/)
-1. [@aJiea](https://github.com/aJiea) / [仓库](https://github.com/aJiea/omooc2py/) / [教程](https://aJiea.gitbooks.io/omooc2py/)
 1. [@LilinAndLilian](https://github.com/LilinAndLilian) / [仓库](https://github.com/LilinAndLilian/omooc2py/) / [教程](https://LilinAndLilian.gitbooks.io/omooc2py/)
 1. [@Cloudtree11](https://github.com/Cloudtree11) / [仓库](https://github.com/Cloudtree11/omooc2py/) / [教程](https://Cloudtree11.gitbooks.io/omooc2py/)
 1. [@4plus-ma](https://github.com/4plus-ma) / [仓库](https://github.com/4plus-ma/omooc2py/) / [教程](https://4plus-ma.gitbooks.io/omooc2py/)
@@ -158,20 +163,20 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 #### 9
+1. ★ [@suluren](https://github.com/suluren) / [仓库](https://github.com/suluren/omooc2py/) / [教程](https://suluren.gitbooks.io/omooc2py/)
+1. ★ [@Awlter](https://github.com/Awlter) / [仓库](https://github.com/Awlter/omooc2py/) / [教程](https://Awlter.gitbooks.io/omooc2py/)
+1. ★ [@wzzlj](https://github.com/wzzlj) / [仓库](https://github.com/wzzlj/omooc2py/) / [教程](https://wzzlj.gitbooks.io/omooc2py/)
+1. ★ [@zoejane](https://github.com/zoejane) / [仓库](https://github.com/zoejane/omooc2py/) / [教程](https://zoejane.gitbooks.io/omooc2py/)
 1. [@ibrother](https://github.com/ibrother) / [仓库](https://github.com/ibrother/omooc2py/) / [教程](https://ibrother.gitbooks.io/omooc2py/)
 1. [@jaspereclipse](https://github.com/jaspereclipse) / [仓库](https://github.com/jaspereclipse/omooc2py/) / [教程](https://jaspereclipse.gitbooks.io/omooc2py/)
 1. [@Cen74](https://github.com/Cen74) / [仓库](https://github.com/Cen74/omooc2py/) / [教程](https://Cen74.gitbooks.io/omooc2py/)
 1. [@xpgeng](https://github.com/xpgeng) / [仓库](https://github.com/xpgeng/omooc2py/) / [教程](https://xpgeng.gitbooks.io/omooc2py/)
 1. [@faketooth](https://github.com/faketooth) / [仓库](https://github.com/faketooth/omooc2py/) / [教程](https://faketooth.gitbooks.io/omooc2py/)
-1. [@suluren](https://github.com/suluren) / [仓库](https://github.com/suluren/omooc2py/) / [教程](https://suluren.gitbooks.io/omooc2py/)
-1. [@Awlter](https://github.com/Awlter) / [仓库](https://github.com/Awlter/omooc2py/) / [教程](https://Awlter.gitbooks.io/omooc2py/)
 1. [@ddtnt](https://github.com/ddtnt) / [仓库](https://github.com/ddtnt/omooc2py/) / [教程](https://ddtnt.gitbooks.io/omooc2py/)
 1. [@Demi](https://github.com/Demi) / [仓库](https://github.com/Demi/omooc2py/) / [教程](https://Demi.gitbooks.io/omooc2py/)
 1. [@doreenduo43](https://github.com/doreenduo43) / [仓库](https://github.com/doreenduo43/omooc2py/) / [教程](https://doreenduo43.gitbooks.io/omooc2py/)
 1. [@iBarbabob](https://github.com/iBarbabob) / [仓库](https://github.com/iBarbabob/omooc2py/) / [教程](https://iBarbabob.gitbooks.io/omooc2py/)
 1. [@mac-naxin](https://github.com/mac-naxin) / [仓库](https://github.com/mac-naxin/omooc2py/) / [教程](https://mac-naxin.gitbooks.io/omooc2py/)
-1. [@wzzlj](https://github.com/wzzlj) / [仓库](https://github.com/wzzlj/omooc2py/) / [教程](https://wzzlj.gitbooks.io/omooc2py/)
-1. [@zoejane](https://github.com/zoejane) / [仓库](https://github.com/zoejane/omooc2py/) / [教程](https://zoejane.gitbooks.io/omooc2py/)
 1. [@zoewang91](https://github.com/zoewang91) / [仓库](https://github.com/zoewang91/omooc2py/) / [教程](https://zoewang91.gitbooks.io/omooc2py/)
 1. [@shawn0lee0](https://github.com/shawn0lee0) / [仓库](https://github.com/shawn0lee0/omooc2py/) / [教程](https://shawn0lee0.gitbooks.io/omooc2py/)
 1. [@Ericmio](https://github.com/Ericmio) / [仓库](https://github.com/Ericmio/omooc2py/) / [教程](https://Ericmio.gitbooks.io/omooc2py/)

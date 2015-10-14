@@ -11,7 +11,7 @@
   + [文档](https://github.com/csufuyi/niubility/wiki)
   + 成员(深圳为主):
     * [free](https://github.com/csufuyi),[教程](http://csufuyi.gitbooks.io/python-startup/content/)
-    * [弓和箭](https://github.com/badboy315),[教程](http://badboy315.gitbooks.io/pythoncamp0/content/)
+    * [弓和箭](https://github.com/badboy315),[教程](https://www.gitbook.com/book/badboy315/pythoncamp/details)
     * [00](https://github.com/kidult00),[教程](http://kidult00.gitbooks.io/kidult-s-python-book/content/)
 1. BookGiver
   + [仓库](https://github.com/YixuanBurnett/BookGiver)
@@ -93,7 +93,7 @@ Helen Li | [yingsheng](https://github.com/yingsheng) | 无效链接[.py](https:/
 
 姓名 | ID | 仓库 | 发布 | DISQUS
 ---- | ---- | ---- | ---- | ----
-★弓和箭(`组长`) | [badboy315](https://github.com/badboy315) | [2组](https://github.com/2TT/2t);[.py](https://github.com/badboy315/omooc.py) / [.md](https://github.com/badboy315/pythoncamp0) | [book](http://badboy315.gitbooks.io/pythoncamp0/content/) | Y
+★弓和箭(`组长`) | [badboy315](https://github.com/badboy315) | [2组](https://github.com/2TT/2t);[.py](https://github.com/badboy315/omooc.py) / [.md](https://github.com/badboy315/pythoncamp0) | [book](https://www.gitbook.com/book/badboy315/pythoncamp/details) | Y
 ★00 | [kidult00](https://github.com/kidult00) | [.py](https://github.com/kidult00/omooc.py) / [.md](https://github.com/kidult00/pythoncamp0) | [book](http://kidult00.gitbooks.io/kidult-s-python-book/content/) | **Y** 
 tianfrank | [tianfrank](https://github.com/tianfrank) | [.py](https://github.com/tianfrank/omooc.py) / [.md](https://github.com/tianfrank/pythoncamp0) | [book](http://tianfrank.gitbooks.io/frank-python-practice/content/) | ? 
 wenzy | [Wenzy--](https://github.com/Wenzy--) | [.py](https://github.com/Wenzy--/omooc.py) / [.md](https://github.com/Wenzy--/pythoncamp0) | 暂时没有GitBook教程 | ? 
