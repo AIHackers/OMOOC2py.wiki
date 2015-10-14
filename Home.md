@@ -71,7 +71,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 
 
 #### 上
-1. [@wp-lai](https://github.com/wp-lai) / [仓库](https://github.com/wp-lai/my_0moocpy/) / [教程](https://www.gitbook.com/book/wp-lai/learn-python/)
+1. [@wp-lai](https://github.com/wp-lai) / [仓库](https://github.com/wp-lai/my_0moocpy/) / [教程](https://wp-lai.gitbooks.io/learn-python/)
 1. [@ziz9](https://github.com/ziz9) / [仓库](https://github.com/ziz9/omooc2py/) / [教程](https://ziz9.gitbooks.io/omooc2py/)
 1. [@conn820](https://github.com/conn820) / [仓库](https://github.com/conn820/omooc2py/) / [教程](https://conn820.gitbooks.io/omooc2py/)
 1. [@jiaoqing](https://github.com/jiaoqing) / [仓库](https://github.com/jiaoqing/omooc2py/) / [教程](https://jiaoqing.gitbooks.io/omooc2py/)
