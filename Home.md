@@ -6,7 +6,7 @@ be [Kaopulity](http://wiki.woodpecker.org.cn/moin/KaoPulity), anti [Naive](http:
 ## 第二期
 ~ 索引格式
 
-1. [@ZoomQuiet](https://github.com/zoomquiet) / [仓库](https://github.com/zoomquiet/omooc2py/) / [教程](https://zoomquiet.gitbooks.io/omooc2py/)
+1. [@ZoomQuiet](https://github.com/zoomquiet) / [仓库](https://github.com/zoomquiet/omooc2py/) / [教程](http://omooc.zoomquiet.io)
 
 
 ### 学员索引
