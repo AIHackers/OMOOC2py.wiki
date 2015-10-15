@@ -1,7 +1,6 @@
 - 录音: [omooc2py/151010_0wd0](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/index.html)
 - 幻灯: [OMOOC2py_101.pdf](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/OMOOC2py_101.pdf)
 - 导图: ![151010_yzp_mmappin.jpg](http://openmindclub.qiniudn.com/res/tapes/omooc/omooc2py/151010_0wd0/151010_yzp_mmappin.jpg)
-- 速记整理：[dama_151010](https://github.com/OpenMindClub/OMOOC2py/wiki/dama_151010)
   + 感谢这位第一时间给大家挠痒痒儿的学员!
   + [@shawn0lee0](https://github.com/shawn0lee0)
 
